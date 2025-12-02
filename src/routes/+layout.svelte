@@ -9,4 +9,6 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children()}
+<div class="max-w-6xl mx-auto">
+	{@render children()}
+</div>
